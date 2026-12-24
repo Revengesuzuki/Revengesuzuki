@@ -1,16 +1,15 @@
-## Hi there 👋
-
-<!--
-**Revengesuzuki/Revengesuzuki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+<a href="https://revengesuzuki.me/"><picture><source media="(max-width: 600px)" srcset="https://revengesuzuki.github.io/profile-art/header-phone.svg?v=70f8c27f"><img src="https://revengesuzuki.github.io/profile-art/header.svg?v=b4a6275d" width="100%" align="top" alt="Revenge Suzuki. I work on how games move and fight, in C++ and Unreal Engine."></picture></a>
+<a href="https://revengesuzuki.me/#about"><picture><source media="(max-width: 600px)" srcset="https://revengesuzuki.github.io/profile-art/about-phone.svg?v=4891e837"><img src="https://revengesuzuki.github.io/profile-art/about.svg?v=50337647" width="100%" align="top" alt="A step should have weight, and so should a hit. Most of my time goes into movement, collision and combat, and the tools behind them. Outside of code I read a lot of manhwa, murim and wuxia above all. The mountains come from there."></picture></a>
+<!-- PROJECTS:START -->
+<a href="https://github.com/Revengesuzuki/rsGuard"><picture><source media="(max-width: 600px)" srcset="https://revengesuzuki.github.io/profile-art/projects/rsGuard-phone.svg?v=f064f7f1"><img src="https://revengesuzuki.github.io/profile-art/projects/rsGuard-wide.svg?v=a102a78b" width="100%" align="top" alt="rsGuard. Finds and hides malware posted as a &quot;fix&quot; in GitHub issues, pull requests and discussions: fake PowerShell (irm | iex) commands, password-protected archives, account phishing and AI prompt injection. GitHub Action, browser extension and CLI. No AI service or API key."></picture></a>
+<a href="https://github.com/Revengesuzuki/rsBase"><picture><source media="(max-width: 600px)" srcset="https://revengesuzuki.github.io/profile-art/projects/rsBase-phone.svg?v=625f58c1"><img src="https://revengesuzuki.github.io/profile-art/projects/rsBase-wide.svg?v=78c32d95" width="100%" align="top" alt="rsBase. rsBase is a free desktop program for studying chess"></picture></a>
+<a href="https://github.com/Revengesuzuki/rsElsewhere"><picture><source media="(max-width: 600px)" srcset="https://revengesuzuki.github.io/profile-art/projects/rsElsewhere-phone.svg?v=b0c6de67"><img src="https://revengesuzuki.github.io/profile-art/projects/rsElsewhere-wide.svg?v=dc20fe96" width="100%" align="top" alt="rsElsewhere. Set a computer to another language or time zone, and a program that worked a minute ago can give a wrong answer. Test suites rarely notice, because CI machines speak English and live in UTC."></picture></a>
+<a href="https://github.com/Revengesuzuki/rsguard-live-test"><picture><source media="(max-width: 600px)" srcset="https://revengesuzuki.github.io/profile-art/projects/rsguard-live-test-phone.svg?v=992260bd"><img src="https://revengesuzuki.github.io/profile-art/projects/rsguard-live-test-wide.svg?v=0fe6a378" width="100%" align="top" alt="rsguard-live-test. Short-lived test repository for rsGuard. Contains no malware."></picture></a>
+<!-- PROJECTS:END -->
+<!-- STATS:START -->
+<a href="https://github.com/Revengesuzuki"><picture><source media="(max-width: 600px)" srcset="https://revengesuzuki.github.io/profile-art/stats/stats-phone.svg?v=e568c358"><img src="https://revengesuzuki.github.io/profile-art/stats/stats-wide.svg?v=7e988557" width="100%" align="top" alt="384 contributions since 4 December 2019. Current streak 7 days. Longest streak 7 days, 18 to 24 December. 12 followers, 17 stars."></picture></a>
+<!-- STATS:END -->
+<a href="mailto:rstudioshq@gmail.com"><picture><source media="(max-width: 600px)" srcset="https://revengesuzuki.github.io/profile-art/foot-phone.svg?v=2f26a7e1"><img src="https://revengesuzuki.github.io/profile-art/foot.svg?v=52f2d609" width="100%" align="top" alt="Open to internships and junior gameplay programming roles. rstudioshq@gmail.com"></picture></a>
+<a href="https://revengesuzuki.me/#contact"><picture><source media="(max-width: 600px)" srcset="https://revengesuzuki.github.io/profile-art/foot-copy-phone.svg?v=0cee61c2"><img src="https://revengesuzuki.github.io/profile-art/foot-copy.svg?v=2204852d" width="100%" align="top" alt="Copy email"></picture></a>
+</p>
