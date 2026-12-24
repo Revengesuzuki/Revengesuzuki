@@ -1,0 +1,50 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "23,53 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/projects.yml]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: projects
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the finished README
+        run: |
+          curl -fsS --retry 5 --retry-all-errors --retry-delay 10 -o new.md https://revengesuzuki.github.io/profile-art/README.md
+          grep -q 'PROJECTS:START' new.md && grep -q 'STATS:END' new.md
+          mv new.md README.md
+          git rm -rq --ignore-unmatch '*.svg'
+
+      - name: Commit if something changed
+        run: |
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Update profile"
+          git pull -q --rebase
+          git push -q
+
+      # GitHub switches scheduled workflows off after 60 quiet days. Enabling it again resets the count.
+      - name: Keep the schedule alive
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow enable projects.yml --repo "$GITHUB_REPOSITORY"
